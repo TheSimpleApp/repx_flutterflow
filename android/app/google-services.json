@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "79244044904",
+    "project_id": "rep-x-5afy5y",
+    "storage_bucket": "rep-x-5afy5y.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79244044904:android:fef579f85ee2f8c021a9dd",
+        "android_client_info": {
+          "package_name": "com.simple.repx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "79244044904-6tj3gs3h2kl6evmkrv61l939n8fmm3jv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.simple.repx",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "79244044904-at2uvlsokrvuai8oric057banek5g7o2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.simple.repx",
+            "certificate_hash": "f2cab236f1a4f3cacaec7a14fb38b17ee7d1aabc"
+          }
+        },
+        {
+          "client_id": "79244044904-g4c92s64apb4j852gv9u8natofp4c8ho.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuZvMC-DskdLTTWZmRNlnCT9eyrQ4FPNQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "79244044904-g4c92s64apb4j852gv9u8natofp4c8ho.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "79244044904-bs59k3hk6hvob0bvna72ubmn6jki18gq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.simple.repx"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
